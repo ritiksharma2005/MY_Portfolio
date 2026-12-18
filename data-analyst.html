@@ -9,7 +9,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
     
     <!-- Style Sheets -->
     <link rel="stylesheet" href="css/style.css">
@@ -17,22 +17,29 @@
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="dark-theme">
+<body class="light-theme modern-da-theme">
+
+    <!-- Soft Corner Pastel Wave Decorators -->
+    <div class="da-wave-top"></div>
+    <div class="da-wave-bottom"></div>
 
     <!-- Navigation Header -->
     <header class="navbar" id="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo" id="nav-logo">
-                Ritik <span class="logo-accent">Sharma</span> <span class="badge badge-analytics">Data Analyst</span>
+                <span class="logo-brand">RITIK<span class="logo-dot">.</span></span>
             </a>
             
             <nav class="nav-menu" id="nav-menu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link active">About & Skills</a></li>
+                    <li><a href="data-analyst.html" class="nav-link active">Data Analyst</a></li>
+                    <li><a href="electrical-engineering.html" class="nav-link">Electrical Engineer</a></li>
+                    <li><a href="developer.html" class="nav-link">Developer</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
                     <li><a href="#experience" class="nav-link">Experience</a></li>
                     <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#por-section" class="nav-link">Leadership & POR</a></li>
+                    <li><a href="#por-section" class="nav-link">Leadership &amp; POR</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -54,54 +61,84 @@
 
     <!-- Main Content Container -->
     <main>
-        <!-- Dedicated Hero Banner Section -->
-        <section class="hero-landing-section" id="home">
-            <div class="profile-header-card card">
-                <div class="profile-avatar-box">
-                    <img src="assets/profile.jpg" alt="Ritik Sharma Real Photograph" class="profile-img">
+        <!-- Dedicated Hero Section (Clean Open Layout Matching Reference) -->
+        <section class="da-hero-section" id="home">
+            <div class="da-hero-grid">
+                <!-- Left: Circular Photo with Animated Blue Orbital Arc -->
+                <div class="da-avatar-orbit">
+                    <svg class="da-avatar-ring-svg" viewBox="0 0 268 268" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="134" cy="134" r="127" stroke="rgba(37, 99, 235, 0.12)" stroke-width="2" />
+                        <path d="M 218 40 A 127 127 0 0 1 224 222" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" />
+                        <circle cx="224" cy="222" r="5" fill="#2563eb" />
+                    </svg>
+                    <div class="da-avatar-frame">
+                        <img src="assets/profile.jpg" alt="Ritik Sharma Real Photograph" class="da-avatar-img">
+                    </div>
                 </div>
-                <div class="profile-info-box">
-                    <span class="institution-badge badge-analytics">
-                        <i data-lucide="bar-chart-3"></i> Data Analytics & BI Specialist
-                    </span>
-                    <h1 class="profile-name">Ritik Sharma</h1>
-                    <p class="profile-tagline">
-                        B.Tech Electrical Engineering (NIT Surat) • Power BI, SQL, Python, Excel & Tableau
-                    </p>
 
-                    <!-- Contact Details Pills -->
-                    <div class="contact-pills">
-                        <a href="mailto:ritiknit96@gmail.com" class="pill-link pill-email">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-email"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                            ritiknit96@gmail.com
-                        </a>
-                        <a href="tel:+919594396048" class="pill-link pill-phone">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                            +91 9594396048
-                        </a>
-                        <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer" class="pill-link pill-github">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                            GitHub
-                        </a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="pill-link pill-linkedin">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0077b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                            LinkedIn
-                        </a>
-                        <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer" class="pill-link pill-instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-                            ritik96.in
-                        </a>
-                        <span class="pill-text pill-location">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-location"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            NIT Surat, India
+                <!-- Right: Profile Identity, Contact & Actions -->
+                <div class="da-hero-content">
+                    <span class="da-eyebrow">
+                        <span class="da-eyebrow-bar"></span>
+                        DATA ANALYST PROFILE
+                    </span>
+
+                    <div class="da-title-row">
+                        <h1 class="da-hero-title">
+                            Data Analytics &amp;<br>
+                            <span class="da-gradient-text">Business Intelligence</span>
+                        </h1>
+                        <span class="da-role-pill">
+                            <i data-lucide="briefcase"></i> Open for Analytics Roles
                         </span>
                     </div>
 
-                    <div class="hero-actions" style="margin-top: 0.85rem;">
-                        <a href="https://drive.google.com/file/d/1p1MXulINzy2JIHfly_M4T5H72uDyWYpr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-analytics">
+                    <h2 class="da-hero-name">Ritik Sharma</h2>
+                    <p class="da-hero-sub">
+                        B.Tech Electrical Engineering (NIT Surat) • Power BI, SQL, Python, Excel &amp; Tableau
+                    </p>
+
+                    <!-- Inline Contact Details Row -->
+                    <div class="da-contact-inline">
+                        <a href="mailto:ritiknit96@gmail.com" class="da-contact-item" title="Send Email">
+                            <i data-lucide="mail"></i> ritiknit96@gmail.com
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="tel:+919594396048" class="da-contact-item" title="Call Direct">
+                            <i data-lucide="phone"></i> +91 9594396048
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="GitHub Profile">
+                            <i data-lucide="github"></i> GitHub
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="LinkedIn Profile">
+                            <i data-lucide="linkedin"></i> LinkedIn
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="Instagram Profile">
+                            <i data-lucide="instagram"></i> @ritik96.in
+                        </a>
+                        <span class="da-sep">|</span>
+                        <span class="da-contact-item" title="Current Location">
+                            <i data-lucide="map-pin"></i> NIT Surat, India
+                        </span>
+                    </div>
+
+                    <!-- Analytics Competency Chips -->
+                    <div class="da-skill-chips">
+                        <span class="da-chip"><i data-lucide="bar-chart-2"></i> Power BI &amp; DAX</span>
+                        <span class="da-chip"><i data-lucide="database"></i> SQL Query Optimization</span>
+                        <span class="da-chip"><i data-lucide="search"></i> Exploratory Data Analysis</span>
+                        <span class="da-chip"><i data-lucide="layers"></i> Business Intelligence</span>
+                    </div>
+
+                    <!-- Call to Action Buttons -->
+                    <div class="da-hero-actions">
+                        <a href="https://drive.google.com/file/d/1p1MXulINzy2JIHfly_M4T5H72uDyWYpr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="da-btn-gradient">
                             <i data-lucide="file-text"></i> Download Data Analyst Resume (PDF)
                         </a>
-                        <a href="#projects" class="btn btn-secondary">
+                        <a href="#projects" class="da-btn-outline">
                             <i data-lucide="folder-git-2"></i> View Power BI Projects
                         </a>
                     </div>
@@ -110,17 +147,49 @@
         </section>
 
         <!-- About & Skills Section -->
-        <section class="about-section" id="about">
-            <div class="section-header">
-                <span class="section-tagline">Analytics Expertise</span>
-                <h2 class="section-title">Technical Skills & Profile</h2>
-                <div class="section-line"></div>
+        <section class="about-section" id="about" style="padding-top: 2rem;">
+            <div class="da-section-head">
+                <span class="da-section-kicker">ANALYTICS EXPERTISE</span>
+                <h2 class="da-section-heading">Technical Skills &amp; <span class="da-gradient-text">Profile</span></h2>
+                <p class="da-section-sub">Power BI modeling, SQL query optimization, Python EDA, and executive dashboard architecture.</p>
+            </div>
+
+            <!-- 4 Core Competency Cards Row -->
+            <div class="da-pillars-grid">
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="bar-chart-2"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Data Analysis</h4>
+                        <p>Exploratory Data Analysis (EDA), cleaning, and insight generation using Python (Pandas, NumPy) and Excel.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="database"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Data Modeling</h4>
+                        <p>Building automated ETL pipelines, data warehousing structures, and relational models for reporting.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="bar-chart-3"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>BI &amp; Visualization</h4>
+                        <p>Interactive executive dashboards and KPI reports using Power BI (DAX), Tableau, and Excel Pivot Tables.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="code-2"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Query Optimization</h4>
+                        <p>Writing clean, optimized SQL (MySQL) queries with joins, aggregations, and filtering for large datasets.</p>
+                    </div>
+                </div>
             </div>
 
             <div class="about-grid">
                 <!-- Bio Card -->
-                <div class="card bio-card">
-                    <h3 class="card-title"><i data-lucide="user-check"></i> Analytical Summary</h3>
+                <div class="card bio-card card-accent-analytics tilt-3d-card">
+                    <h3 class="card-title"><i data-lucide="user-check" style="color: #2563eb;"></i> Analytical Summary</h3>
                     <p class="bio-text">
                         Graduating in Electrical Engineering from NIT Surat with strong expertise in Data Analytics. Experienced in building automated data extraction pipelines, formulating complex DAX queries in Power BI, executing Exploratory Data Analysis (EDA) in Python, and transforming operational data into executive dashboards.
                     </p>
@@ -139,49 +208,49 @@
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Instagram</span>
-                            <span class="detail-value"><i data-lucide="instagram" class="footer-icon"></i> @ritik96.in</span>
+                            <span class="detail-value"><i data-lucide="instagram" class="footer-icon" style="color: #e1306c;"></i> @ritik96.in</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Technical & Soft Skills Card -->
-                <div class="card skills-card">
-                    <h3 class="card-title"><i data-lucide="sliders"></i> Technical & Soft Skills</h3>
+                <div class="card skills-card card-accent-analytics tilt-3d-card">
+                    <h3 class="card-title"><i data-lucide="sliders" style="color: #2563eb;"></i> Technical &amp; Soft Skills</h3>
                     
                     <div class="skills-container">
                         <div class="skill-group">
                             <h4 class="skill-group-title">
-                                <span>Core Data Analytics Skills</span>
+                                <span>📊 Core Data Analytics Skills</span>
                                 <span class="badge badge-analytics">Analytics</span>
                             </h4>
                             <div class="skill-bars">
                                 <div class="skill-bar-wrapper">
                                     <div class="skill-bar-info">
-                                        <span>Power BI & DAX (Data Modeling & Reports)</span>
-                                        <span>92%</span>
+                                        <span>Power BI &amp; DAX (Data Modeling &amp; Reports)</span>
+                                        <span class="skill-pct pct-blue">92%</span>
                                     </div>
-                                    <div class="skill-bar"><div class="skill-progress analytics" style="width: 92%"></div></div>
+                                    <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 92%"></div></div>
                                 </div>
                                 <div class="skill-bar-wrapper">
                                     <div class="skill-bar-info">
                                         <span>SQL (MySQL, Joins, Aggregations, Optimization)</span>
-                                        <span>88%</span>
+                                        <span class="skill-pct pct-blue">88%</span>
                                     </div>
-                                    <div class="skill-bar"><div class="skill-progress analytics" style="width: 88%"></div></div>
+                                    <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 88%"></div></div>
                                 </div>
                                 <div class="skill-bar-wrapper">
                                     <div class="skill-bar-info">
                                         <span>Python (Pandas, NumPy, Matplotlib, Seaborn)</span>
-                                        <span>85%</span>
+                                        <span class="skill-pct pct-blue">85%</span>
                                     </div>
-                                    <div class="skill-bar"><div class="skill-progress analytics" style="width: 85%"></div></div>
+                                    <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 85%"></div></div>
                                 </div>
                                 <div class="skill-bar-wrapper">
                                     <div class="skill-bar-info">
-                                        <span>Tableau & Excel (Pivot Tables, VLOOKUP)</span>
-                                        <span>82%</span>
+                                        <span>Tableau &amp; Excel (Pivot Tables, VLOOKUP)</span>
+                                        <span class="skill-pct pct-blue">82%</span>
                                     </div>
-                                    <div class="skill-bar"><div class="skill-progress analytics" style="width: 82%"></div></div>
+                                    <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 82%"></div></div>
                                 </div>
                             </div>
                         </div>
@@ -189,18 +258,18 @@
 
                     <!-- Skill Badges -->
                     <div class="skills-badges">
-                        <span class="badge">Power BI</span>
-                        <span class="badge">DAX Formulas</span>
-                        <span class="badge">SQL Queries</span>
-                        <span class="badge">Python EDA</span>
-                        <span class="badge">Tableau</span>
-                        <span class="badge">Excel VLOOKUP</span>
-                        <span class="badge">ETL Pipelines</span>
-                        <span class="badge">Data Warehousing</span>
-                        <span class="badge">Teamwork & Collaboration</span>
-                        <span class="badge">Technical Communication</span>
-                        <span class="badge">Problem Solving</span>
-                        <span class="badge">Project Coordination</span>
+                        <span class="badge badge-blue">Power BI</span>
+                        <span class="badge badge-purple">DAX Formulas</span>
+                        <span class="badge badge-cyan">SQL Queries</span>
+                        <span class="badge badge-purple">Python EDA</span>
+                        <span class="badge badge-blue">Tableau</span>
+                        <span class="badge badge-emerald">Excel VLOOKUP</span>
+                        <span class="badge badge-cyan">ETL Pipelines</span>
+                        <span class="badge badge-blue">Data Warehousing</span>
+                        <span class="badge badge-purple">Teamwork &amp; Collaboration</span>
+                        <span class="badge badge-amber">Technical Communication</span>
+                        <span class="badge badge-cyan">Problem Solving</span>
+                        <span class="badge badge-emerald">Project Coordination</span>
                     </div>
                 </div>
             </div>
@@ -209,7 +278,7 @@
         <!-- Experience Timeline Section -->
         <section class="experience-section" id="experience">
             <div class="section-header">
-                <span class="section-tagline">Industry Experience</span>
+                <span class="section-tagline tagline-analytics">Industry Experience</span>
                 <h2 class="section-title">Data Analyst Internships</h2>
                 <div class="section-line"></div>
             </div>
@@ -289,8 +358,8 @@
         <!-- Projects Showcase Section -->
         <section class="projects-section" id="projects">
             <div class="section-header">
-                <span class="section-tagline">Data Engineering, AI Automation & Analytics</span>
-                <h2 class="section-title">Data Analytics & Automation Projects</h2>
+                <span class="section-tagline tagline-analytics">Data Engineering, AI Automation &amp; Analytics</span>
+                <h2 class="section-title">Data Analytics &amp; Automation Projects</h2>
                 <div class="section-line"></div>
             </div>
 
@@ -649,16 +718,16 @@
                 </div>
 
                 <!-- Project 9: AI-Powered Automated Newsroom (SPECIAL AUTOMATION & GENAI HIGHLIGHT) -->
-                <div class="card project-card" style="border: 2px solid rgba(168, 85, 247, 0.45); background: linear-gradient(145deg, rgba(168, 85, 247, 0.04), rgba(236, 72, 153, 0.04)); box-shadow: 0 8px 24px rgba(168, 85, 247, 0.12);">
+                <div class="card project-card" id="developer" style="border: 1.5px solid rgba(37, 99, 235, 0.35); background: linear-gradient(145deg, rgba(37, 99, 235, 0.04), rgba(59, 130, 246, 0.02)); box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);">
                     <div class="project-img-box" style="position: relative;">
                         <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?fit=crop&w=800&h=500&q=80" alt="AI-Powered Automated Newsroom & Instagram Automation" class="project-img">
-                        <div style="position: absolute; top: 12px; right: 12px; background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%); color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+                        <div style="position: absolute; top: 12px; right: 12px; background: #2563eb; color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.28);">
                             🤖 SPECIAL AUTOMATION ✨
                         </div>
                     </div>
                     <div class="project-details-box">
                         <div style="margin-bottom: 0.4rem;">
-                            <span class="badge" style="background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(236, 72, 153, 0.2)); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); font-weight: 700; font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 9999px;">
+                            <span class="badge badge-analytics" style="font-weight: 700; font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 9999px;">
                                 🌟 SPECIAL FEATURED PROJECT
                             </span>
                         </div>
@@ -682,8 +751,8 @@
 
                         <!-- Key Metrics & Automation Highlights -->
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.4rem;">
-                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem; background: rgba(168, 85, 247, 0.15); color: #c084fc; border-color: rgba(168, 85, 247, 0.3);">⚡ 100% Automated Pipeline</span>
-                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem; background: rgba(236, 72, 153, 0.15); color: #f472b6; border-color: rgba(236, 72, 153, 0.3);">🤖 GenAI News Ranking & Captions</span>
+                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">⚡ 100% Automated Pipeline</span>
+                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">🤖 GenAI News Ranking & Captions</span>
                             <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">🎨 Dynamic Poster Generation</span>
                             <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">📱 Auto Instagram & Telegram Workflow</span>
                         </div>
@@ -697,7 +766,7 @@
                         </ul>
 
                         <div class="project-actions" style="margin-top: 0.85rem;">
-                            <a href="https://github.com/ritiksharma2005/news_post" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm" style="background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%); border: none; color: #fff;">
+                            <a href="https://github.com/ritiksharma2005/news_post" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> View GitHub Repository
                             </a>
                         </div>
@@ -709,14 +778,14 @@
         <!-- Positions of Responsibility Section -->
         <section class="por-section" id="por-section">
             <div class="section-header">
-                <span class="section-tagline">Campus Leadership</span>
+                <span class="section-tagline tagline-analytics">Campus Leadership</span>
                 <h2 class="section-title">Positions of Responsibility (POR)</h2>
                 <div class="section-line"></div>
             </div>
 
             <div class="por-grid-cards">
                 <!-- POR Card 1: ATPAC -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="award"></i>
@@ -736,7 +805,7 @@
                 </div>
 
                 <!-- POR Card 2: RIAC -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="lightbulb"></i>
@@ -756,7 +825,7 @@
                 </div>
 
                 <!-- POR Card 3: NSS -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="heart"></i>
@@ -776,7 +845,7 @@
                 </div>
 
                 <!-- POR Card 4: Cultural Affairs -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="sparkles"></i>
@@ -796,7 +865,7 @@
                 </div>
 
                 <!-- POR Card 5: SPARSH -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="users"></i>
@@ -816,7 +885,7 @@
                 </div>
 
                 <!-- POR Card 6: Alumni Association -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="link"></i>
@@ -840,14 +909,14 @@
         <!-- Contact Section -->
         <section class="contact-section" id="contact">
             <div class="section-header">
-                <span class="section-tagline">Get In Touch</span>
+                <span class="section-tagline tagline-analytics">Get In Touch</span>
                 <h2 class="section-title">Contact Ritik</h2>
                 <div class="section-line"></div>
             </div>
 
             <div class="contact-grid">
                 <div class="contact-info">
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                         </div>
@@ -857,7 +926,7 @@
                         </div>
                     </div>
 
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                         </div>
@@ -867,7 +936,7 @@
                         </div>
                     </div>
 
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(168, 85, 247, 0.2); border: 1px solid rgba(168, 85, 247, 0.45);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
                         </div>
@@ -877,7 +946,7 @@
                         </div>
                     </div>
 
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(14, 165, 233, 0.2); border: 1px solid rgba(14, 165, 233, 0.45);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                         </div>
@@ -887,7 +956,7 @@
                         </div>
                     </div>
 
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.45);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                         </div>
@@ -897,7 +966,7 @@
                         </div>
                     </div>
 
-                    <div class="card info-card">
+                    <div class="card info-card tilt-3d-card">
                         <div class="info-icon-box" style="background: rgba(245, 158, 11, 0.2); border: 1px solid rgba(245, 158, 11, 0.45);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
                         </div>
@@ -908,8 +977,8 @@
                     </div>
                 </div>
 
-                <div class="card contact-form-card">
-                    <h3 class="card-title">Send a Message</h3>
+                <div class="card contact-form-card card-accent-analytics">
+                    <h3 class="card-title"><i data-lucide="message-square" style="color: var(--accent-analytics);"></i> <strong>Send a Message</strong></h3>
                     <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
                         <input type="hidden" name="access_key" value="de851278-1e55-4f8c-be2b-cb0ef5bcbc7a">
                         <div class="form-group">

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritik Sharma | Developer &amp; Automation Portfolio</title>
+    <meta name="description" content="Developer & AI Automation Portfolio of Ritik Sharma - NIT Surat (SVNIT), Python, FastAPI, React, PostgreSQL, Gemini & Groq AI Automation, SETU Platform.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Style Sheets -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="light-theme modern-da-theme">
+
+    <!-- Soft Corner Pastel Wave Decorators -->
+    <div class="da-wave-top"></div>
+    <div class="da-wave-bottom"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                <span class="logo-brand">RITIK<span class="logo-dot">.</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="data-analyst.html" class="nav-link">Data Analyst</a></li>
+                    <li><a href="electrical-engineering.html" class="nav-link">Electrical Engineer</a></li>
+                    <li><a href="developer.html" class="nav-link active">Developer</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#por-section" class="nav-link">Leadership &amp; POR</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Button -->
+                <button class="btn-icon mobile-menu-toggle" id="menu-toggle" aria-label="Open mobile menu">
+                    <i data-lucide="menu" class="open-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Dedicated Hero Section -->
+        <section class="da-hero-section" id="home">
+            <div class="da-hero-grid">
+                <!-- Left: Circular Photo with Animated Blue Orbital Arc -->
+                <div class="da-avatar-orbit">
+                    <svg class="da-avatar-ring-svg" viewBox="0 0 268 268" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="134" cy="134" r="127" stroke="rgba(37, 99, 235, 0.12)" stroke-width="2" />
+                        <path d="M 218 40 A 127 127 0 0 1 224 222" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" />
+                        <circle cx="224" cy="222" r="5" fill="#2563eb" />
+                    </svg>
+                    <div class="da-avatar-frame">
+                        <img src="assets/profile.jpg" alt="Ritik Sharma Real Photograph" class="da-avatar-img">
+                    </div>
+                </div>
+
+                <!-- Right: Profile Identity, Contact & Actions -->
+                <div class="da-hero-content">
+                    <span class="da-eyebrow">
+                        <span class="da-eyebrow-bar"></span>
+                        DEVELOPER PROFILE
+                    </span>
+
+                    <div class="da-title-row">
+                        <h1 class="da-hero-title">
+                            Software Development &amp;<br>
+                            <span class="da-gradient-text">Automation Specialist</span>
+                        </h1>
+                        <span class="da-role-pill">
+                            <i data-lucide="code-2"></i> Open for Engagements
+                        </span>
+                    </div>
+
+                    <h2 class="da-hero-name">Ritik Sharma</h2>
+                    <p class="da-hero-sub">
+                        B.Tech Electrical Engineering (NIT Surat) • Python, Full-Stack Development, FastAPI &amp; AI Automation
+                    </p>
+
+                    <!-- Inline Contact Details Row -->
+                    <div class="da-contact-inline">
+                        <a href="mailto:ritiknit96@gmail.com" class="da-contact-item" title="Send Email">
+                            <i data-lucide="mail"></i> ritiknit96@gmail.com
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="tel:+919594396048" class="da-contact-item" title="Call Direct">
+                            <i data-lucide="phone"></i> +91 9594396048
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="GitHub Profile">
+                            <i data-lucide="github"></i> GitHub
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="LinkedIn Profile">
+                            <i data-lucide="linkedin"></i> LinkedIn
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="Instagram Profile">
+                            <i data-lucide="instagram"></i> @ritik96.in
+                        </a>
+                        <span class="da-sep">|</span>
+                        <span class="da-contact-item" title="Current Location">
+                            <i data-lucide="map-pin"></i> NIT Surat, India
+                        </span>
+                    </div>
+
+                    <!-- Developer Competency Chips -->
+                    <div class="da-skill-chips">
+                        <span class="da-chip"><i data-lucide="code-2"></i> Python Development</span>
+                        <span class="da-chip"><i data-lucide="layers"></i> FastAPI &amp; REST APIs</span>
+                        <span class="da-chip"><i data-lucide="zap"></i> AI &amp; Workflow Automation</span>
+                        <span class="da-chip"><i data-lucide="monitor"></i> Full-Stack Web Development</span>
+                    </div>
+
+                    <!-- Call to Action Buttons -->
+                    <div class="da-hero-actions">
+                        <a href="#projects" class="da-btn-gradient">
+                            <i data-lucide="code-2"></i> View Developer Projects
+                        </a>
+                        <a href="https://drive.google.com/file/d/1p1MXulINzy2JIHfly_M4T5H72uDyWYpr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="da-btn-outline">
+                            <i data-lucide="file-text"></i> View Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Technical Stack Section -->
+        <section class="about-section" id="about" style="padding-top: 2rem;">
+            <div class="da-section-head">
+                <span class="da-section-kicker">SOFTWARE ENGINEERING &amp; ACADEMIC FOUNDATION</span>
+                <h2 class="da-section-heading">Developer Profile &amp; <span class="da-gradient-text">Academic Background</span></h2>
+                <p class="da-section-sub">Technical background, academic credentials at NIT Surat (SVNIT), and software engineering capabilities.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Left Card: Developer Overview -->
+                <div class="card bio-card card-accent-analytics tilt-3d-card">
+                    <h3 class="card-title">
+                        <span class="dev-card-icon-badge"><i data-lucide="user"></i></span>
+                        <strong>Developer Overview</strong>
+                    </h3>
+                    <p class="bio-text" style="margin-bottom: 1.15rem;">
+                        Final-year <strong>B.Tech Electrical Engineering student at NIT Surat (SVNIT)</strong> combining engineering principles with Python software development, REST API engineering, and GenAI workflow automation. Experienced in building full-stack platforms with <strong>FastAPI, PostgreSQL, React, and Tailwind CSS</strong>, automated social/news pipelines using <strong>Gemini &amp; Groq AI</strong>, and desktop GUI engineering tools.
+                    </p>
+                    <div class="bio-details">
+                        <div class="detail-item">
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Institution</span>
+                            <span class="detail-value" style="font-weight: 500;">NIT Surat (SVNIT)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Degree</span>
+                            <span class="detail-value" style="font-weight: 500;">B.Tech in Electrical Engineering (CGPA 6.0)</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Primary Focus</span>
+                            <span class="detail-value" style="font-weight: 500;">Python, FastAPI, React, GenAI Automation</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Instagram</span>
+                            <span class="detail-value" style="font-weight: 500;"><i data-lucide="instagram" class="footer-icon" style="color: #e1306c;"></i> @ritik96.in</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Card: Technical Stack & Tools -->
+                <div class="card skills-card card-accent-analytics tilt-3d-card" id="skills">
+                    <h3 class="card-title">
+                        <span class="dev-card-icon-badge"><i data-lucide="layers"></i></span>
+                        <strong>Technical Stack &amp; Tools</strong>
+                    </h3>
+
+                    <div class="dev-stack-rows">
+                        <div class="dev-stack-row">
+                            <span class="dev-stack-label">Languages</span>
+                            <div class="dev-stack-pills">
+                                <span class="dev-stack-pill">Python</span>
+                                <span class="dev-stack-pill">SQL</span>
+                                <span class="dev-stack-pill">HTML5 / CSS3</span>
+                                <span class="dev-stack-pill">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="dev-stack-row">
+                            <span class="dev-stack-label">Frameworks</span>
+                            <div class="dev-stack-pills">
+                                <span class="dev-stack-pill">FastAPI</span>
+                                <span class="dev-stack-pill">React</span>
+                                <span class="dev-stack-pill">Tailwind CSS</span>
+                                <span class="dev-stack-pill">CustomTkinter</span>
+                            </div>
+                        </div>
+                        <div class="dev-stack-row">
+                            <span class="dev-stack-label">APIs &amp; AI</span>
+                            <div class="dev-stack-pills">
+                                <span class="dev-stack-pill">Gemini API</span>
+                                <span class="dev-stack-pill">Groq AI</span>
+                                <span class="dev-stack-pill">Playwright</span>
+                                <span class="dev-stack-pill">Apify</span>
+                            </div>
+                        </div>
+                        <div class="dev-stack-row">
+                            <span class="dev-stack-label">Data &amp; DevOps</span>
+                            <div class="dev-stack-pills">
+                                <span class="dev-stack-pill">PostgreSQL</span>
+                                <span class="dev-stack-pill">MySQL</span>
+                                <span class="dev-stack-pill">GitHub Actions</span>
+                                <span class="dev-stack-pill">Pillow &amp; ReportLab</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colored Skill Proficiency Bars -->
+                    <div class="skill-bars" style="margin-top: 1.5rem;">
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-info" style="font-weight: 500;">
+                                <span>Python, Automation Pipelines &amp; GenAI APIs</span>
+                                <span class="skill-pct pct-blue">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-info" style="font-weight: 500;">
+                                <span>FastAPI, PostgreSQL &amp; Data Engineering</span>
+                                <span class="skill-pct pct-cyan">86%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bar-cyan" style="width: 86%"></div></div>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-info" style="font-weight: 500;">
+                                <span>React, Tailwind CSS &amp; Frontend UI</span>
+                                <span class="skill-pct pct-purple">84%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bar-purple" style="width: 84%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Software, Full-Stack & Automation Projects Showcase -->
+        <section class="projects-section" id="projects">
+            <div class="da-section-head">
+                <span class="da-section-kicker">ENGINEERING SOFTWARE, FULL-STACK &amp; AI AUTOMATION</span>
+                <h2 class="da-section-heading">Developer &amp; <span class="da-gradient-text">Automation Projects</span></h2>
+                <p class="da-section-sub">Real-world full-stack platforms, AI automation workflows, and Python engineering desktop tools.</p>
+            </div>
+
+            <div class="project-grid">
+                <!-- Project 1: AI-Powered Automated Newsroom -->
+                <div class="card project-card" style="border: 1.5px solid rgba(37, 99, 235, 0.35); background: linear-gradient(145deg, rgba(37, 99, 235, 0.04), rgba(59, 130, 246, 0.02)); box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);">
+                    <div class="project-img-box" style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?fit=crop&w=800&h=500&q=80" alt="AI-Powered Automated Newsroom & Instagram Automation" class="project-img">
+                        <div style="position: absolute; top: 12px; right: 12px; background: #2563eb; color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.28);">
+                            🤖 SPECIAL AUTOMATION ✨
+                        </div>
+                    </div>
+                    <div class="project-details-box">
+                        <div style="margin-bottom: 0.4rem;">
+                            <span class="badge badge-purple" style="font-weight: 700; font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 9999px;">
+                                🌟 SPECIAL FEATURED PROJECT
+                            </span>
+                        </div>
+                        <div class="project-title-row">
+                            <h4 class="project-card-title">📰 AI-Powered Automated Newsroom &amp; Instagram Automation</h4>
+                        </div>
+                        <p class="project-desc">
+                            Built an end-to-end AI-powered news automation platform that collects news from APIs and Instagram sources, analyzes and ranks stories using GenAI, removes duplicates, and generates original news content. Automatically produces branded Instagram posters, captions, and delivers content through scheduled workflows.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Gemini API</span>
+                            <span class="tag">Groq AI</span>
+                            <span class="tag">Apify</span>
+                            <span class="tag">Playwright</span>
+                            <span class="tag">GitHub Actions</span>
+                            <span class="tag">Pillow (PIL)</span>
+                            <span class="tag">Instagram Graph API</span>
+                            <span class="tag">Telegram Bot API</span>
+                        </div>
+
+                        <ul class="timeline-bullet-list" style="margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-secondary);">
+                            <li>Automated <strong>news collection, deduplication, relevance filtering, and ranking</strong> across NewsData.io, GNews, Guardian API, and RSS feeds.</li>
+                            <li>Utilized <strong>Gemini &amp; Groq Multimodal AI</strong> for automated story classification, summarization, viral headline generation, and caption synthesis.</li>
+                            <li>Integrated <strong>Instagram monitoring &amp; web scraping</strong> using Apify and Playwright to track trending social stories.</li>
+                            <li>Engineered an automated <strong>Poster Generation Engine</strong> using Python/Pillow to overlay headlines, brand logos, and AI visuals into publish-ready social assets.</li>
+                            <li>Orchestrated <strong>GitHub Actions cron workflows</strong> with a human-in-the-loop Telegram Bot review interface before live social media publishing.</li>
+                        </ul>
+
+                        <div class="project-actions" style="margin-top: 0.85rem;">
+                            <a href="https://github.com/ritiksharma2005/news_post" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm">
+                                <i data-lucide="github"></i> View GitHub Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: SETU Energy Supply Chain Resilience Platform -->
+                <div class="card project-card">
+                    <div class="project-img-box">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?fit=crop&w=800&h=500&q=80" alt="SETU India Energy Supply Chain Resilience Platform" class="project-img">
+                    </div>
+                    <div class="project-details-box">
+                        <div class="project-title-row">
+                            <h4 class="project-card-title">🛢️ SETU — India Energy Supply Chain Resilience Platform</h4>
+                        </div>
+                        <p class="project-desc">
+                            Developed an end-to-end analytics platform to monitor <strong>India's crude oil supply-chain risks</strong>, combining geopolitical news, shipping corridors, commodity prices, sanctions, and petroleum buffer data into a unified dashboard for risk monitoring and decision support.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Tailwind CSS</span>
+                            <span class="tag">Leaflet Maps</span>
+                            <span class="tag">Data Engineering</span>
+                        </div>
+
+                        <ul class="timeline-bullet-list" style="margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-secondary);">
+                            <li>Built a <strong>data pipeline</strong> collecting and processing geopolitical news from Google News RSS and government feeds, with duplicate detection, relevance filtering, and risk classification across <strong>7 major maritime corridors</strong>.</li>
+                            <li>Developed a <strong>risk-scoring algorithm</strong> using event severity and exponential time decay to generate corridor risk scores from <strong>0–100</strong> for real-time threat detection.</li>
+                            <li>Integrated <strong>Brent, WTI, USD/INR exchange rates, OFAC sanctions, Strategic Petroleum Reserves (SPR), refinery stocks, and geopolitical events</strong>, served via FastAPI REST APIs.</li>
+                            <li>Created an interactive <strong>React dashboard</strong> featuring an interactive world map (Leaflet), riskometers, corridor risk breakdown bars, commodity price charts, buffer-stock tracking, and live news feeds.</li>
+                        </ul>
+
+                        <div class="project-actions" style="margin-top: 0.85rem;">
+                            <a href="https://github.com/ritiksharma2005/SETU-Energy-Supply-Chain-Analytics-Platform-" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm">
+                                <i data-lucide="github"></i> View GitHub Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Earthing Sizing Calculator -->
+                <div class="card project-card">
+                    <div class="project-img-box">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?fit=crop&w=800&h=500&q=80" alt="Earthing Sizing Calculator" class="project-img">
+                    </div>
+                    <div class="project-details-box">
+                        <div class="project-title-row">
+                            <h4 class="project-card-title">⚡ Earthing Sizing Calculator (Python GUI Tool)</h4>
+                        </div>
+                        <p class="project-desc">
+                            Developed a desktop GUI tool to automate ground-grid design calculations and generate professional PDF reports based on IEEE 80-2013 standards.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">CustomTkinter</span>
+                            <span class="tag">ReportLab</span>
+                            <span class="tag">IEEE 80-2013</span>
+                        </div>
+                        <ul class="timeline-bullet-list" style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-secondary);">
+                            <li>Automated calculations including <strong>mesh voltage, step voltage, GPR, fault current, and resistance</strong>.</li>
+                            <li>Developed an interactive GUI using <strong>CustomTkinter</strong>.</li>
+                            <li>Integrated automated <strong>PDF report generation</strong> using ReportLab.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 4: Customer & Sales Analysis (SQL & Python) -->
+                <div class="card project-card">
+                    <div class="project-img-box">
+                        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?fit=crop&w=800&h=500&q=80" alt="Customer and Sales Analysis SQL Python" class="project-img">
+                    </div>
+                    <div class="project-details-box">
+                        <div class="project-title-row">
+                            <h4 class="project-card-title">📊 Customer &amp; Sales Analysis (SQL &amp; Python)</h4>
+                        </div>
+                        <p class="project-desc">
+                            Analyzed <strong>10,000+ transactional records across 7 relational tables</strong> to understand customer behavior, sales performance, product categories, and seller contribution. Used SQL for business analysis and Python for data cleaning, preprocessing, and visualization.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Matplotlib</span>
+                            <span class="tag">Jupyter Notebook</span>
+                            <span class="tag">Relational DB</span>
+                        </div>
+                        <ul class="timeline-bullet-list" style="margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-secondary);">
+                            <li>Worked with <strong>7 relational tables</strong> covering customers, orders, order items, payments, products, sellers, and geolocation, analyzing entity relationships using SQL.</li>
+                            <li>Performed <strong>data cleaning and preprocessing using Python and Pandas</strong>, integrating SQL query results into Jupyter Notebook for exploratory analysis.</li>
+                            <li>Executed complex SQL queries to analyze <strong>customer distribution, sales trends, product categories, seller performance, retention, and YoY growth</strong>.</li>
+                        </ul>
+                        <div class="project-actions" style="margin-top: 0.85rem;">
+                            <a href="https://github.com/ritiksharma2005/Customer-Sales-Analysis-using-SQL-and-Python#-customer--sales-analysis-using-sql-and-python" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm">
+                                <i data-lucide="github"></i> View GitHub Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Positions of Responsibility Section -->
+        <section class="por-section" id="por-section">
+            <div class="da-section-head">
+                <span class="da-section-kicker">CAMPUS LEADERSHIP</span>
+                <h2 class="da-section-heading">Positions of <span class="da-gradient-text">Responsibility (POR)</span></h2>
+            </div>
+
+            <div class="por-grid-cards">
+                <!-- POR Card 1: ATPAC -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="award"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Chief Manager</h3>
+                    <h4 class="por-card-org">Alumni &amp; Training Placement Council (ATPAC)</h4>
+                    <p class="por-card-text">
+                        Contributed to placement activities, training operations, and alumni engagement. Coordinated student teams, supported campus event planning, and managed recruitment logistics.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Leadership</span>
+                        <span class="tag">Team Management</span>
+                        <span class="tag">Placement Operations</span>
+                    </div>
+                </div>
+
+                <!-- POR Card 2: RIAC -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="lightbulb"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Convener</h3>
+                    <h4 class="por-card-org">Research &amp; Innovations Affairs Council (RIAC)</h4>
+                    <p class="por-card-text">
+                        Involved in coordinating research and innovation initiatives across the institute. Managed student teams, planned research symposiums, and encouraged student project participation.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Research Management</span>
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Planning</span>
+                    </div>
+                </div>
+
+                <!-- POR Card 3: NSS -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="heart"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Senior Executive</h3>
+                    <h4 class="por-card-org">National Service Scheme (NSS)</h4>
+                    <p class="por-card-text">
+                        Participated in and directed social outreach, community development drives, and environmental awareness camps with student volunteers.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Social Responsibility</span>
+                        <span class="tag">Teamwork</span>
+                        <span class="tag">Community Outreach</span>
+                    </div>
+                </div>
+
+                <!-- POR Card 4: Cultural Affairs -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="sparkles"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Chief Manager</h3>
+                    <h4 class="por-card-org">Cultural Affairs</h4>
+                    <p class="por-card-text">
+                        Managed the planning, logistics, and execution of major institute cultural programs. Coordinated student teams and handled event responsibilities under strict time constraints.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Event Management</span>
+                        <span class="tag">Team Leadership</span>
+                        <span class="tag">Operations</span>
+                    </div>
+                </div>
+
+                <!-- POR Card 5: SPARSH -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="users"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Active Participant</h3>
+                    <h4 class="por-card-org">SPARSH Cultural Fest</h4>
+                    <p class="por-card-text">
+                        Actively participated in SPARSH, SVNIT's premier student cultural fest in Gujarat. Gained experience in team coordination, event execution, and fast-paced collaboration.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Collaboration</span>
+                        <span class="tag">Event Execution</span>
+                        <span class="tag">Coordination</span>
+                    </div>
+                </div>
+
+                <!-- POR Card 6: Alumni Association -->
+                <div class="card por-card-item tilt-3d-card">
+                    <div class="por-header-row">
+                        <div class="por-icon-box"><i data-lucide="link"></i></div>
+                        <span class="por-inst">SVNIT, Surat</span>
+                    </div>
+                    <h3 class="por-card-title">Student Member</h3>
+                    <h4 class="por-card-org">Alumni Association</h4>
+                    <p class="por-card-text">
+                        Contributed to student–alumni interaction programs, networking events, and mentorship engagement initiatives across institute alumni channels.
+                    </p>
+                    <div class="por-skills-tags">
+                        <span class="tag">Networking</span>
+                        <span class="tag">Interpersonal Skills</span>
+                        <span class="tag">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="da-section-head">
+                <span class="da-section-kicker">COMMUNICATION</span>
+                <h2 class="da-section-heading">Contact &amp; <span class="da-gradient-text">Inquiries</span></h2>
+                <p class="da-section-sub">Reach out for software development collaborations, automation workflows, or technical inquiries.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3);">
+                            <i data-lucide="mail" style="color: #3b82f6;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Direct Email</h4>
+                            <p><a href="mailto:ritiknit96@gmail.com">ritiknit96@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3);">
+                            <i data-lucide="phone" style="color: #10b981;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone / Contact</h4>
+                            <p><a href="tel:+919594396048">+91 9594396048</a></p>
+                        </div>
+                    </div>
+
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(168, 85, 247, 0.15); border: 1px solid rgba(168, 85, 247, 0.35);">
+                            <i data-lucide="github" style="color: #7c3aed;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>GitHub</h4>
+                            <p><a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer">github.com/ritiksharma2005</a></p>
+                        </div>
+                    </div>
+
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(14, 165, 233, 0.15); border: 1px solid rgba(14, 165, 233, 0.35);">
+                            <i data-lucide="linkedin" style="color: #0284c7;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
+                        </div>
+                    </div>
+
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(244, 63, 94, 0.15); border: 1px solid rgba(244, 63, 94, 0.35);">
+                            <i data-lucide="instagram" style="color: #e1306c;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Instagram</h4>
+                            <p><a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer">@ritik96.in</a></p>
+                        </div>
+                    </div>
+
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box" style="background: rgba(37, 99, 235, 0.15); border: 1px solid rgba(37, 99, 235, 0.35);">
+                            <i data-lucide="map-pin" style="color: #2563eb;"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>NIT Surat (SVNIT), India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card contact-form-card card-accent-analytics">
+                    <h3 class="card-title"><i data-lucide="message-square" style="color: #2563eb;"></i> <strong>Send a Message</strong></h3>
+                    <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="de851278-1e55-4f8c-be2b-cb0ef5bcbc7a">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" name="email" required placeholder="Enter your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" name="subject" required placeholder="Software Development / Automation Inquiry">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" name="message" required rows="4" placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-analytics" id="btn-submit">
+                            <span>Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                    <div class="form-status" id="form-status"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Ritik Sharma. Developer &amp; Automation Portfolio (NIT Surat).</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" class="footer-icon"></i> @ritik96.in</a>
+                <span>•</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" class="footer-icon"></i> LinkedIn</a>
+                <span>•</span>
+                <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer"><i data-lucide="github" class="footer-icon"></i> GitHub</a>
+                <span>•</span>
+                <a href="mailto:ritiknit96@gmail.com"><i data-lucide="mail" class="footer-icon"></i> ritiknit96@gmail.com</a>
+                <span>•</span>
+                <a href="index.html"><i data-lucide="home" class="footer-icon"></i> Main Portfolio Home ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

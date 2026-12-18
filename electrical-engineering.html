@@ -5,34 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ritik Sharma | Electrical Power System Engineering Portfolio</title>
     <meta name="description" content="Dedicated Electrical Engineering Portfolio of Ritik Sharma - NIT Surat (SVNIT) B.Tech EE, Power Systems, Substation Automation (33/11kV), SCADA, MATLAB, Tata Power Kalyan internship.">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Style Sheets -->
     <link rel="stylesheet" href="css/style.css">
-    
+
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="dark-theme">
+<body class="light-theme modern-da-theme">
+
+    <!-- Soft Corner Pastel Wave Decorators -->
+    <div class="da-wave-top"></div>
+    <div class="da-wave-bottom"></div>
 
     <!-- Navigation Header -->
     <header class="navbar" id="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo" id="nav-logo">
-                Ritik <span class="logo-accent">Sharma</span> <span class="badge badge-electrical">Electrical Engineer</span>
+                <span class="logo-brand">RITIK<span class="logo-dot">.</span></span>
             </a>
-            
+
             <nav class="nav-menu" id="nav-menu">
                 <ul>
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link active">About & Skills</a></li>
+                    <li><a href="data-analyst.html" class="nav-link">Data Analyst</a></li>
+                    <li><a href="electrical-engineering.html" class="nav-link active">Electrical Engineer</a></li>
+                    <li><a href="developer.html" class="nav-link">Developer</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
                     <li><a href="#experience" class="nav-link">Experience</a></li>
                     <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#por-section" class="nav-link">Leadership & POR</a></li>
+                    <li><a href="#por-section" class="nav-link">Leadership &amp; POR</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -54,62 +61,84 @@
 
     <!-- Main Content Container -->
     <main>
-        <!-- Dedicated Hero Banner Section -->
-        <section class="hero-landing-section" id="home">
-            <div class="profile-header-card card">
-                <div class="profile-avatar-box">
-                    <img src="assets/profile.jpg" alt="Ritik Sharma Real Photograph" class="profile-img">
+        <!-- Dedicated Hero Section (Clean Open Layout Matching Redesign) -->
+        <section class="da-hero-section" id="home">
+            <div class="da-hero-grid">
+                <!-- Left: Circular Photo with Animated Orbital Arc -->
+                <div class="da-avatar-orbit">
+                    <svg class="da-avatar-ring-svg" viewBox="0 0 268 268" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="134" cy="134" r="127" stroke="rgba(37, 99, 235, 0.12)" stroke-width="2" />
+                        <path d="M 218 40 A 127 127 0 0 1 224 222" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" />
+                        <circle cx="224" cy="222" r="5" fill="#2563eb" />
+                    </svg>
+                    <div class="da-avatar-frame">
+                        <img src="assets/profile.jpg" alt="Ritik Sharma Real Photograph" class="da-avatar-img">
+                    </div>
                 </div>
-                <div class="profile-info-box">
-                    <span class="institution-badge badge-electrical">
-                        <i data-lucide="zap"></i> Electrical Engineering • NIT Surat (SVNIT)
-                    </span>
-                    <h1 class="profile-name">Ritik Sharma</h1>
-                    <p class="profile-tagline">
-                        Electrical Engineering | Power Systems | Electrical Equipment | Project Execution
-                    </p>
 
-                    <!-- Contact Details Pills -->
-                    <div class="contact-pills">
-                        <a href="mailto:ritiknit96@gmail.com" class="pill-link pill-email">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-email"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                            ritiknit96@gmail.com
-                        </a>
-                        <a href="tel:+919594396048" class="pill-link pill-phone">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                            +91 9594396048
-                        </a>
-                        <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer" class="pill-link pill-github">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                            GitHub
-                        </a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="pill-link pill-linkedin">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0077b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                            LinkedIn
-                        </a>
-                        <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer" class="pill-link pill-instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-                            ritik96.in
-                        </a>
-                        <span class="pill-text pill-location">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-location"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            NIT Surat, India
+                <!-- Right: Profile Identity, Contact & Actions -->
+                <div class="da-hero-content">
+                    <span class="da-eyebrow">
+                        <span class="da-eyebrow-bar"></span>
+                        ELECTRICAL POWER ENGINEERING • NIT SURAT (SVNIT)
+                    </span>
+
+                    <div class="da-title-row">
+                        <h1 class="da-hero-title">
+                            Electrical Engineering<br>
+                            <span class="da-gradient-text">Power Systems</span>
+                        </h1>
+                        <span class="da-role-pill">
+                            <i data-lucide="zap"></i> Open for Core EE Roles
                         </span>
                     </div>
 
-                    <!-- Four Small Core Domain Skill Boxes -->
-                    <div class="hero-skill-boxes" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem;">
-                        <span class="badge badge-electrical" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">POWER SYSTEMS</span>
-                        <span class="badge badge-electrical" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">ELECTRICAL MACHINES</span>
-                        <span class="badge badge-electrical" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">TRANSFORMERS & SWITCHGEAR</span>
-                        <span class="badge badge-electrical" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">PROJECT EXECUTION</span>
+                    <h2 class="da-hero-name">Ritik Sharma</h2>
+                    <p class="da-hero-sub">
+                        Electrical Engineering | Power Systems | Electrical Equipment | Project Execution
+                    </p>
+
+                    <!-- Inline Contact Details Row -->
+                    <div class="da-contact-inline">
+                        <a href="mailto:ritiknit96@gmail.com" class="da-contact-item" title="Send Email">
+                            <i data-lucide="mail"></i> ritiknit96@gmail.com
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="tel:+919594396048" class="da-contact-item" title="Call Direct">
+                            <i data-lucide="phone"></i> +91 9594396048
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="GitHub Profile">
+                            <i data-lucide="github"></i> GitHub
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="LinkedIn Profile">
+                            <i data-lucide="linkedin"></i> LinkedIn
+                        </a>
+                        <span class="da-sep">|</span>
+                        <a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer" class="da-contact-item" title="Instagram Profile">
+                            <i data-lucide="instagram"></i> @ritik96.in
+                        </a>
+                        <span class="da-sep">|</span>
+                        <span class="da-contact-item" title="Current Location">
+                            <i data-lucide="map-pin"></i> NIT Surat, India
+                        </span>
                     </div>
 
-                    <div class="hero-actions" style="margin-top: 0.85rem;">
-                        <a href="https://drive.google.com/file/d/1YC9DSloOvHTaTgJz4LeROu1q4s64NZUX/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-electrical">
+                    <!-- Electrical Competency Chips -->
+                    <div class="da-skill-chips">
+                        <span class="da-chip"><i data-lucide="zap"></i> Power Systems</span>
+                        <span class="da-chip"><i data-lucide="cpu"></i> Electrical Machines</span>
+                        <span class="da-chip"><i data-lucide="activity"></i> Transformers &amp; Switchgear</span>
+                        <span class="da-chip"><i data-lucide="check-circle-2"></i> Project Execution</span>
+                    </div>
+
+                    <!-- Call to Action Buttons -->
+                    <div class="da-hero-actions">
+                        <a href="https://drive.google.com/file/d/1YC9DSloOvHTaTgJz4LeROu1q4s64NZUX/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="da-btn-gradient">
                             <i data-lucide="file-text"></i> Download Electrical Resume (PDF)
                         </a>
-                        <a href="#projects" class="btn btn-secondary">
+                        <a href="#projects" class="da-btn-outline">
                             <i data-lucide="folder-git-2"></i> View Electrical Projects
                         </a>
                     </div>
@@ -118,95 +147,172 @@
         </section>
 
         <!-- About & Skills Section -->
-        <section class="about-section" id="about">
-            <div class="section-header">
-                <span class="section-tagline">Engineering Expertise</span>
-                <h2 class="section-title">Technical Skills & Profile</h2>
-                <div class="section-line"></div>
+        <section class="about-section" id="about" style="padding-top: 2rem;">
+            <div class="da-section-head">
+                <span class="da-section-kicker">ENGINEERING EXPERTISE</span>
+                <h2 class="da-section-heading">Technical Skills &amp; <span class="da-gradient-text">Profile</span></h2>
+                <p class="da-section-sub">Core electrical power systems, rotating machines, transformers, switchgear protection, and end-to-end project execution.</p>
+            </div>
+
+            <!-- 4 Core Competency Cards Row -->
+            <div class="da-pillars-grid">
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="zap"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Power Systems</h4>
+                        <p>Generation, transmission, distribution networks, and industrial substation operations &amp; safety.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="cpu"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Electrical Machines</h4>
+                        <p>Rotating machines, transformer diagnostics, load behavior, and drive fundamentals.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="shield-check"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Protection &amp; Earthing</h4>
+                        <p>Switchgear protection schemes, fault clearing, and IEEE 80-2013 ground-grid sizing.</p>
+                    </div>
+                </div>
+                <div class="da-pillar-card">
+                    <div class="da-pillar-icon"><i data-lucide="sliders"></i></div>
+                    <div class="da-pillar-body">
+                        <h4>Tools &amp; Execution</h4>
+                        <p>MATLAB modeling, Python automation tools, transistor prototyping, and technical documentation.</p>
+                    </div>
+                </div>
             </div>
 
             <div class="about-grid">
                 <!-- Bio Card: About Me -->
-                <div class="card bio-card">
-                    <h3 class="card-title"><i data-lucide="user-check"></i> About Me</h3>
+                <div class="card bio-card card-accent-analytics tilt-3d-card">
+                    <h3 class="card-title"><i data-lucide="user-check" style="color: #2563eb;"></i> <strong>About Me</strong></h3>
                     <p class="bio-text" style="margin-bottom: 0.85rem;">
-                        I am a final-year <strong>Electrical Engineering student at SVNIT, Surat</strong>, with an interest in power systems, electrical equipment, and project execution. During my internship at <strong>Tata Power</strong>, I gained practical exposure to power transmission, distribution, electrical equipment, maintenance practices, testing, and electrical safety.
+                        I am a final-year <strong>Electrical Engineering student at SVNIT, Surat</strong>, with an
+                        interest in power systems, electrical equipment, and project execution. During my internship at
+                        <strong>Tata Power</strong>, I gained practical exposure to power transmission, distribution,
+                        electrical equipment, maintenance practices, testing, and electrical safety.
                     </p>
                     <p class="bio-text" style="margin-bottom: 0.85rem;">
-                        I enjoy connecting my academic knowledge with practical engineering problems. My projects include a <strong>Python-based Earthing Sizing Calculator</strong> based on IEEE 80-2013 calculations and a <strong>BC547 transistor-based Water Level Indicator</strong>, where I worked on circuit design, sensing, and prototyping.
+                        I enjoy connecting my academic knowledge with practical engineering problems. My projects
+                        include a <strong>Python-based Earthing Sizing Calculator</strong> based on IEEE 80-2013
+                        calculations and a <strong>BC547 transistor-based Water Level Indicator</strong>, where I worked
+                        on circuit design, sensing, and prototyping.
                     </p>
                     <p class="bio-text">
-                        Along with technical skills, my leadership responsibilities at SVNIT have given me experience in <strong>team coordination, communication, planning, and execution</strong>.
+                        Along with technical skills, my leadership responsibilities at SVNIT have given me experience in
+                        <strong>team coordination, communication, planning, and execution</strong>.
                     </p>
                     <div class="bio-details" style="margin-top: 1.25rem;">
                         <div class="detail-item">
-                            <span class="detail-label">Institution</span>
-                            <span class="detail-value">NIT Surat (SVNIT)</span>
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Institution</span>
+                            <span class="detail-value" style="font-weight: 500;">NIT Surat (SVNIT)</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Degree</span>
-                            <span class="detail-value">B.Tech in Electrical Engineering (CGPA 6.0)</span>
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Degree</span>
+                            <span class="detail-value" style="font-weight: 500;">B.Tech in Electrical Engineering (CGPA 6.0)</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Primary Domain</span>
-                            <span class="detail-value">Power Systems, Protection & Earthing, Equipment & Execution</span>
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Primary Domain</span>
+                            <span class="detail-value" style="font-weight: 500;">Power Systems, Protection &amp; Earthing, Equipment &amp; Execution</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Instagram</span>
-                            <span class="detail-value"><i data-lucide="instagram" class="footer-icon"></i> @ritik96.in</span>
+                            <span class="detail-label" style="font-weight: 500; color: #475569;">Instagram</span>
+                            <span class="detail-value" style="font-weight: 500;"><i data-lucide="instagram" class="footer-icon" style="color: #e1306c;"></i> @ritik96.in</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Technical & Soft Skills Card -->
-                <div class="card skills-card">
-                    <h3 class="card-title"><i data-lucide="sliders"></i> Technical & Categorized Skills</h3>
-                    
+                <!-- Technical & Categorized Skills Card -->
+                <div class="card skills-card card-accent-analytics tilt-3d-card">
+                    <h3 class="card-title"><i data-lucide="sliders" style="color: #2563eb;"></i> <strong>Technical &amp; Categorized Skills</strong></h3>
+
                     <div class="skills-container">
+                        <!-- Colored Engineering Proficiency Bar Chart -->
+                        <div class="skill-group">
+                            <h4 class="skill-group-title">
+                                <span><strong>⚡ Core Engineering Proficiency</strong></span>
+                                <span class="badge badge-analytics">Power &amp; Execution</span>
+                            </h4>
+                            <div class="skill-bars">
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-bar-info" style="font-weight: 500;">
+                                        <span>Power Systems, Transmission &amp; Distribution</span>
+                                        <span class="skill-pct pct-blue">90%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress bar-blue" style="width: 90%"></div></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-bar-info" style="font-weight: 500;">
+                                        <span>Transformers, Switchgear &amp; Protection</span>
+                                        <span class="skill-pct pct-cyan">88%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress bar-cyan" style="width: 88%"></div></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-bar-info" style="font-weight: 500;">
+                                        <span>Electrical Machines, Control &amp; Measurements</span>
+                                        <span class="skill-pct pct-purple">86%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress bar-purple" style="width: 86%"></div></div>
+                                </div>
+                                <div class="skill-bar-wrapper">
+                                    <div class="skill-bar-info" style="font-weight: 500;">
+                                        <span>MATLAB, Python &amp; Earthing (IEEE 80-2013)</span>
+                                        <span class="skill-pct pct-emerald">85%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress bar-emerald" style="width: 85%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
                         <!-- Category 1: Core Electrical -->
-                        <div class="skill-group" style="margin-bottom: 1.25rem;">
+                        <div class="skill-group">
                             <h4 class="skill-group-title" style="margin-bottom: 0.6rem;">
-                                <span>⚡ Core Electrical</span>
-                                <span class="badge badge-electrical">Core</span>
+                                <span><strong>⚡ Core Electrical</strong></span>
+                                <span class="badge badge-analytics">Core</span>
                             </h4>
                             <div class="skills-badges">
-                                <span class="badge">Power Systems</span>
-                                <span class="badge">Electrical Machines</span>
-                                <span class="badge">Transformers</span>
-                                <span class="badge">Switchgear & Protection</span>
-                                <span class="badge">Electrical Measurements</span>
-                                <span class="badge">Control Systems</span>
-                                <span class="badge">Earthing & Grounding</span>
+                                <span class="badge badge-blue">Power Systems</span>
+                                <span class="badge badge-amber">Electrical Machines</span>
+                                <span class="badge badge-cyan">Transformers</span>
+                                <span class="badge badge-cyan">Switchgear &amp; Protection</span>
+                                <span class="badge badge-blue">Electrical Measurements</span>
+                                <span class="badge badge-purple">Control Systems</span>
+                                <span class="badge badge-emerald">Earthing &amp; Grounding</span>
                             </div>
                         </div>
 
                         <!-- Category 2: Engineering Tools -->
-                        <div class="skill-group" style="margin-bottom: 1.25rem;">
+                        <div class="skill-group">
                             <h4 class="skill-group-title" style="margin-bottom: 0.6rem;">
-                                <span>🛠️ Engineering Tools</span>
-                                <span class="badge badge-electrical">Tools</span>
+                                <span><strong>🛠️ Engineering Tools</strong></span>
+                                <span class="badge badge-analytics">Tools</span>
                             </h4>
                             <div class="skills-badges">
-                                <span class="badge">MATLAB</span>
-                                <span class="badge">MS Excel</span>
-                                <span class="badge">Python</span>
-                                <span class="badge">CustomTkinter</span>
-                                <span class="badge">ReportLab</span>
+                                <span class="badge badge-cyan">MATLAB</span>
+                                <span class="badge badge-emerald">MS Excel</span>
+                                <span class="badge badge-blue">Python</span>
+                                <span class="badge badge-purple">CustomTkinter</span>
+                                <span class="badge badge-amber">ReportLab</span>
                             </div>
                         </div>
 
                         <!-- Category 3: Professional Skills -->
                         <div class="skill-group">
                             <h4 class="skill-group-title" style="margin-bottom: 0.6rem;">
-                                <span>🤝 Professional Skills</span>
-                                <span class="badge badge-electrical">Soft Skills</span>
+                                <span><strong>🤝 Professional Skills</strong></span>
+                                <span class="badge badge-purple">Soft Skills</span>
                             </h4>
                             <div class="skills-badges">
-                                <span class="badge">Project Coordination</span>
-                                <span class="badge">Teamwork</span>
-                                <span class="badge">Communication</span>
-                                <span class="badge">Leadership</span>
-                                <span class="badge">Problem Solving</span>
+                                <span class="badge badge-purple">Project Coordination</span>
+                                <span class="badge badge-blue">Teamwork</span>
+                                <span class="badge badge-cyan">Communication</span>
+                                <span class="badge badge-amber">Leadership</span>
+                                <span class="badge badge-emerald">Problem Solving</span>
                             </div>
                         </div>
                     </div>
@@ -216,16 +322,16 @@
 
         <!-- Industrial Experience Section -->
         <section class="experience-section" id="experience">
-            <div class="section-header">
-                <span class="section-tagline">Industrial Experience</span>
-                <h2 class="section-title">Field Internship</h2>
-                <div class="section-line"></div>
+            <div class="da-section-head">
+                <span class="da-section-kicker">INDUSTRIAL EXPERIENCE</span>
+                <h2 class="da-section-heading">Field <span class="da-gradient-text">Internship</span></h2>
+                <p class="da-section-sub">Hands-on exposure to power transmission, distribution networks, testing, and electrical safety.</p>
             </div>
 
             <div class="timeline">
                 <!-- Electrical Internship: Tata Power Kalyan -->
                 <div class="timeline-item">
-                    <div class="timeline-dot" style="background: var(--accent-electrical);"></div>
+                    <div class="timeline-dot" style="background: #2563eb;"></div>
                     <div class="timeline-date">May 2024 – June 2024</div>
                     <div class="timeline-content card">
                         <div class="timeline-header-row">
@@ -233,15 +339,15 @@
                                 <h4 class="timeline-title">Electrical Engineering Intern</h4>
                                 <div class="timeline-subtitle">Tata Power Company Ltd. • Kalyan, Maharashtra</div>
                             </div>
-                            <span class="badge badge-electrical">Industrial Internship</span>
+                            <span class="badge badge-analytics">Industrial Internship</span>
                         </div>
                         <p class="timeline-text">
                             <strong>Summary:</strong> Gained practical exposure to <strong>power transmission, distribution, electrical equipment, maintenance, testing, and electrical safety</strong> in an industrial environment.
                         </p>
                         <ul class="timeline-bullet-list">
-                            <li><strong>Power Transmission & Distribution:</strong> Exposure to day-to-day operations of transmission and distribution systems.</li>
-                            <li><strong>Equipment & Maintenance:</strong> Learned about electrical equipment, maintenance procedures, and basic testing practices.</li>
-                            <li><strong>Safety & Project Execution:</strong> Observed electrical safety practices and gained an understanding of technical documentation and project execution.</li>
+                            <li><strong>Power Transmission &amp; Distribution:</strong> Exposure to day-to-day operations of transmission and distribution systems.</li>
+                            <li><strong>Equipment &amp; Maintenance:</strong> Learned about electrical equipment, maintenance procedures, and basic testing practices.</li>
+                            <li><strong>Safety &amp; Project Execution:</strong> Observed electrical safety practices and gained an understanding of technical documentation and project execution.</li>
                         </ul>
                     </div>
                 </div>
@@ -250,29 +356,29 @@
 
         <!-- Projects Showcase Section -->
         <section class="projects-section" id="projects">
-            <div class="section-header">
-                <span class="section-tagline">Engineering Software, Python & AI Automation</span>
-                <h2 class="section-title">Engineering & Automation Projects</h2>
-                <div class="section-line"></div>
+            <div class="da-section-head">
+                <span class="da-section-kicker">ENGINEERING SOFTWARE, PYTHON &amp; AI AUTOMATION</span>
+                <h2 class="da-section-heading">Engineering &amp; <span class="da-gradient-text">Automation Projects</span></h2>
+                <p class="da-section-sub">IEEE 80-2013 ground-grid calculators, sensing hardware circuits, and GenAI engineering workflows.</p>
             </div>
 
             <div class="project-grid">
                 <!-- Project: AI-Powered Automated Newsroom (SPECIAL AUTOMATION & GENAI HIGHLIGHT) -->
-                <div class="card project-card" style="border: 2px solid rgba(168, 85, 247, 0.45); background: linear-gradient(145deg, rgba(168, 85, 247, 0.04), rgba(236, 72, 153, 0.04)); box-shadow: 0 8px 24px rgba(168, 85, 247, 0.12);">
+                <div class="card project-card" style="border: 1.5px solid rgba(37, 99, 235, 0.35); background: linear-gradient(145deg, rgba(37, 99, 235, 0.04), rgba(59, 130, 246, 0.02)); box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);">
                     <div class="project-img-box" style="position: relative;">
                         <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?fit=crop&w=800&h=500&q=80" alt="AI-Powered Automated Newsroom & Instagram Automation" class="project-img">
-                        <div style="position: absolute; top: 12px; right: 12px; background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%); color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+                        <div style="position: absolute; top: 12px; right: 12px; background: #2563eb; color: #fff; padding: 0.3rem 0.75rem; border-radius: 20px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(37, 99, 235, 0.28);">
                             🤖 SPECIAL AUTOMATION ✨
                         </div>
                     </div>
                     <div class="project-details-box">
                         <div style="margin-bottom: 0.4rem;">
-                            <span class="badge" style="background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(236, 72, 153, 0.2)); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.4); font-weight: 700; font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 9999px;">
+                            <span class="badge badge-purple" style="font-weight: 700; font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 9999px;">
                                 🌟 SPECIAL FEATURED AUTOMATION PROJECT
                             </span>
                         </div>
                         <div class="project-title-row">
-                            <h4 class="project-card-title">📰 AI-Powered Automated Newsroom & Instagram Automation</h4>
+                            <h4 class="project-card-title">📰 AI-Powered Automated Newsroom &amp; Instagram Automation</h4>
                         </div>
                         <p class="project-desc">
                             Built an end-to-end AI-powered news automation platform that collects news from APIs and Instagram sources, analyzes and ranks stories using GenAI, removes duplicates, and generates original news content. Automatically produces branded Instagram posters, captions, and delivers content through scheduled workflows.
@@ -291,23 +397,23 @@
 
                         <!-- Key Metrics & Automation Highlights -->
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.4rem;">
-                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem; background: rgba(168, 85, 247, 0.15); color: #c084fc; border-color: rgba(168, 85, 247, 0.3);">⚡ 100% Automated Pipeline</span>
-                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem; background: rgba(236, 72, 153, 0.15); color: #f472b6; border-color: rgba(236, 72, 153, 0.3);">🤖 GenAI News Ranking & Captions</span>
+                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">⚡ 100% Automated Pipeline</span>
+                            <span class="badge badge-purple" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">🤖 GenAI News Ranking &amp; Captions</span>
                             <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">🎨 Dynamic Poster Generation</span>
-                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">📱 Auto Instagram & Telegram Workflow</span>
+                            <span class="badge badge-analytics" style="font-size: 0.78rem; padding: 0.25rem 0.6rem;">📱 Auto Instagram &amp; Telegram Workflow</span>
                         </div>
 
                         <ul class="timeline-bullet-list" style="margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-secondary);">
                             <li>Automated <strong>news collection, deduplication, relevance filtering, and ranking</strong> across NewsData.io, GNews, Guardian API, and RSS feeds.</li>
-                            <li>Utilized <strong>Gemini & Groq Multimodal AI</strong> for automated story classification, summarization, viral headline generation, and caption synthesis.</li>
-                            <li>Integrated <strong>Instagram monitoring & web scraping</strong> using Apify and Playwright to track trending social stories.</li>
+                            <li>Utilized <strong>Gemini &amp; Groq Multimodal AI</strong> for automated story classification, summarization, viral headline generation, and caption synthesis.</li>
+                            <li>Integrated <strong>Instagram monitoring &amp; web scraping</strong> using Apify and Playwright to track trending social stories.</li>
                             <li>Engineered an automated <strong>Poster Generation Engine</strong> using Python/Pillow to overlay headlines, brand logos, and AI visuals into publish-ready social assets.</li>
                             <li>Orchestrated <strong>GitHub Actions cron workflows</strong> with a human-in-the-loop Telegram Bot review interface before live social media publishing.</li>
                         </ul>
 
                         <div class="project-actions" style="margin-top: 0.85rem;">
-                            <a href="https://github.com/ritiksharma2005/news_post" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm" style="background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%); border: none; color: #fff;">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pill-icon icon-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> View GitHub Repository
+                            <a href="https://github.com/ritiksharma2005/news_post" target="_blank" rel="noopener noreferrer" class="btn btn-analytics btn-sm">
+                                <i data-lucide="github"></i> View GitHub Repository
                             </a>
                         </div>
                     </div>
@@ -369,15 +475,15 @@
 
         <!-- Leadership & Responsibility (POR) Section -->
         <section class="por-section" id="por-section">
-            <div class="section-header">
-                <span class="section-tagline">Leadership & Responsibility</span>
-                <h2 class="section-title">Positions of Responsibility (POR)</h2>
-                <div class="section-line"></div>
+            <div class="da-section-head">
+                <span class="da-section-kicker">LEADERSHIP &amp; RESPONSIBILITY</span>
+                <h2 class="da-section-heading">Positions of <span class="da-gradient-text">Responsibility (POR)</span></h2>
+                <p class="da-section-sub">Council convener, placement cell operations, community service, and institute-level team coordination at SVNIT Surat.</p>
             </div>
 
             <div class="por-grid-cards">
                 <!-- POR Card 1: ATPAC -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="award"></i>
@@ -385,7 +491,7 @@
                         <span class="por-inst">SVNIT, Surat</span>
                     </div>
                     <h3 class="por-card-title">Chief Manager</h3>
-                    <h4 class="por-card-org">Alumni & Training Placement Council (ATPAC)</h4>
+                    <h4 class="por-card-org">Alumni &amp; Training Placement Council (ATPAC)</h4>
                     <p class="por-card-text">
                         Contributed to placement activities, training operations, and alumni engagement. Coordinated student teams, supported campus event planning, and managed recruitment logistics.
                     </p>
@@ -397,7 +503,7 @@
                 </div>
 
                 <!-- POR Card 2: RIAC -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="lightbulb"></i>
@@ -405,7 +511,7 @@
                         <span class="por-inst">SVNIT, Surat</span>
                     </div>
                     <h3 class="por-card-title">Convener</h3>
-                    <h4 class="por-card-org">Research & Innovations Affairs Council (RIAC)</h4>
+                    <h4 class="por-card-org">Research &amp; Innovations Affairs Council (RIAC)</h4>
                     <p class="por-card-text">
                         Involved in coordinating research and innovation initiatives across the institute. Managed student teams, planned research symposiums, and encouraged student project participation.
                     </p>
@@ -418,7 +524,7 @@
                 </div>
 
                 <!-- POR Card 3: NSS -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="heart"></i>
@@ -438,7 +544,7 @@
                 </div>
 
                 <!-- POR Card 4: Cultural Affairs -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="sparkles"></i>
@@ -458,7 +564,7 @@
                 </div>
 
                 <!-- POR Card 5: SPARSH -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="users"></i>
@@ -478,7 +584,7 @@
                 </div>
 
                 <!-- POR Card 6: Alumni Association -->
-                <div class="card por-card-item">
+                <div class="card por-card-item tilt-3d-card">
                     <div class="por-header-row">
                         <div class="por-icon-box">
                             <i data-lucide="link"></i>
@@ -501,77 +607,166 @@
 
         <!-- Contact Section -->
         <section class="contact-section" id="contact">
-            <div class="section-header">
-                <span class="section-tagline">Get In Touch</span>
-                <h2 class="section-title">Contact Ritik</h2>
-                <div class="section-line"></div>
+            <div class="da-section-head">
+                <span class="da-section-kicker">GET IN TOUCH</span>
+                <h2 class="da-section-heading">Contact <span class="da-gradient-text">Ritik</span></h2>
+                <p class="da-section-sub">Reach out for Core Electrical Engineering, Power Systems, or Engineering Software opportunities.</p>
             </div>
 
             <div class="contact-grid">
                 <div class="contact-info">
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>Direct Email</h4>
-                            <p><a href="mailto:ritiknit96@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> ritiknit96@gmail.com</a></p>
+                            <p><a href="mailto:ritiknit96@gmail.com"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        style="vertical-align: middle; margin-right: 6px;">
+                                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                    </svg> ritiknit96@gmail.com</a></p>
                         </div>
                     </div>
 
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>Phone / Contact</h4>
-                            <p><a href="tel:+919594396048"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91 9594396048</a></p>
+                            <p><a href="tel:+919594396048"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        style="vertical-align: middle; margin-right: 6px;">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg> +91 9594396048</a></p>
                         </div>
                     </div>
 
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(168, 85, 247, 0.2); border: 1px solid rgba(168, 85, 247, 0.45);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(168, 85, 247, 0.2); border: 1px solid rgba(168, 85, 247, 0.45);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                                <path d="M9 18c-4.51 2-5-2-7-2" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>GitHub</h4>
-                            <p><a href="https://github.com/ritiksharma2005" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg> GitHub Profile</a></p>
+                            <p><a href="https://github.com/ritiksharma2005" target="_blank"
+                                    rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        style="vertical-align: middle; margin-right: 6px;">
+                                        <path
+                                            d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                                        <path d="M9 18c-4.51 2-5-2-7-2" />
+                                    </svg> GitHub Profile</a></p>
                         </div>
                     </div>
 
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(14, 165, 233, 0.2); border: 1px solid rgba(14, 165, 233, 0.45);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(14, 165, 233, 0.2); border: 1px solid rgba(14, 165, 233, 0.45);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect width="4" height="12" x="2" y="9" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>LinkedIn</h4>
-                            <p><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg> LinkedIn Profile</a></p>
+                            <p><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                        <rect width="4" height="12" x="2" y="9" />
+                                        <circle cx="4" cy="4" r="2" />
+                                    </svg> LinkedIn Profile</a></p>
                         </div>
                     </div>
 
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.45);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.45);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>Instagram</h4>
-                            <p><a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg> @ritik96.in</a></p>
+                            <p><a href="https://www.instagram.com/ritik96.in/?hl=en" target="_blank"
+                                    rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        style="vertical-align: middle; margin-right: 6px;">
+                                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                                    </svg> @ritik96.in</a></p>
                         </div>
                     </div>
 
-                    <div class="card info-card">
-                        <div class="info-icon-box" style="background: rgba(245, 158, 11, 0.2); border: 1px solid rgba(245, 158, 11, 0.45);">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+                    <div class="card info-card tilt-3d-card">
+                        <div class="info-icon-box"
+                            style="background: rgba(245, 158, 11, 0.2); border: 1px solid rgba(245, 158, 11, 0.45);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                                <path d="M10 9H8" />
+                                <path d="M16 13H8" />
+                                <path d="M16 17H8" />
+                            </svg>
                         </div>
                         <div class="info-content">
                             <h4>Electrical Resume</h4>
-                            <p><a href="https://drive.google.com/file/d/1YC9DSloOvHTaTgJz4LeROu1q4s64NZUX/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> View PDF Resume</a></p>
+                            <p><a href="https://drive.google.com/file/d/1YC9DSloOvHTaTgJz4LeROu1q4s64NZUX/view?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        style="vertical-align: middle; margin-right: 6px;">
+                                        <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                                        <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                                        <path d="M10 9H8" />
+                                        <path d="M16 13H8" />
+                                        <path d="M16 17H8" />
+                                    </svg> View PDF Resume</a></p>
                         </div>
                     </div>
                 </div>
 
-                <div class="card contact-form-card">
-                    <h3 class="card-title">Send a Message</h3>
+                <div class="card contact-form-card card-accent-analytics">
+                    <h3 class="card-title"><i data-lucide="message-square" style="color: #2563eb;"></i> <strong>Send a Message</strong></h3>
                     <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
                         <input type="hidden" name="access_key" value="de851278-1e55-4f8c-be2b-cb0ef5bcbc7a">
                         <div class="form-group">
@@ -590,7 +785,7 @@
                             <label for="form-message">Message</label>
                             <textarea id="form-message" name="message" required rows="4" placeholder="Write your message here..."></textarea>
                         </div>
-                        <button type="submit" class="btn btn-electrical" id="btn-submit">
+                        <button type="submit" class="btn btn-analytics" id="btn-submit">
                             <span>Send Message</span>
                             <i data-lucide="send"></i>
                         </button>
